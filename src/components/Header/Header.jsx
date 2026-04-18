@@ -8,7 +8,6 @@ function Header({ region, setRegion }) {
       <div className={styles.left}>
         <span className={styles.logo}>WikiPaíses</span>
       </div>
-
       <nav className={styles.nav}>
         <button
           className={`${styles.navBtn} ${region === '' ? styles.active : ''}`}
@@ -26,7 +25,6 @@ function Header({ region, setRegion }) {
           </button>
         ))}
       </nav>
-
       <div className={styles.icons}>
         <span>🌐</span>
         <span>🔍</span>
